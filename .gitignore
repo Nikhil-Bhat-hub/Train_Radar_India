@@ -1,0 +1,13 @@
+node_modules/
+.wrangler/
+.dev.vars*
+.env*
+dry-run/
+*.png
+!docs/*.png
+assets/rail.gz
+dist/
+drylog/
+__pycache__/
+dem/
+*.geojson
